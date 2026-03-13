@@ -1,0 +1,35 @@
+﻿@model GestaoEventos.Models.Categoria
+
+<div class="row justify-content-center align-items-center" style="min-height: 80vh;">
+    <div class="col-md-5">
+        <div class="card shadow border-0 p-4">
+
+            <h4 class="text-info mb-3">
+                <i class="fa-solid fa-eye me-2"></i>Detalhes da Categoria
+            </h4>
+
+            <hr />
+
+            <dl class="row">
+                <dt class="col-sm-4">
+                    Nome
+                </dt>
+
+                <dd class="col-sm-8">
+                    @Model.Nome
+                </dd>
+            </dl>
+
+            <div class="d-grid gap-2 mt-3">
+                <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">
+                    <i class="fa-solid fa-pen-to-square me-1"></i> Editar
+                </a>
+
+                <a asp-action="Index" class="btn btn-link text-muted">
+                    Voltar para lista
+                </a>
+            </div>
+
+        </div>
+    </div>
+</div>
